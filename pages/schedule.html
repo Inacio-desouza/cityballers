@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Schedule — City Ballers</title>
+  <meta name="description" content="View available training sessions and add them to your calendar. Flexible scheduling for private and small group sessions.">
+  <link rel="stylesheet" href="../css/global.css">
+  <link rel="stylesheet" href="../css/nav.css">
+  <link rel="stylesheet" href="../css/hero.css">
+  <link rel="stylesheet" href="../css/schedule.css">
+</head>
+<body>
+  <a href="#main" class="skip-link">Skip to main content</a>
+
+  <!-- ====== Navigation ====== -->
+  <nav class="site-nav" aria-label="Main navigation">
+    <div class="nav-inner">
+      <a href="../index.html" class="nav-logo" aria-label="City Ballers home">
+        <div class="logo-icon">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="10" fill="none" stroke="currentColor" stroke-width="2"/><path d="M12 2a10 10 0 0 1 0 20M12 2a10 10 0 0 0 0 20M2 12h20M12 2c2.5 3 4 6.5 4 10s-1.5 7-4 10M12 2c-2.5 3-4 6.5-4 10s1.5 7 4 10" fill="none" stroke="currentColor" stroke-width="1.5"/></svg>
+        </div>
+        City <span>Ballers</span>
+      </a>
+      <div class="nav-links" id="nav-menu">
+        <a href="../index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="schedule.html">Schedule</a>
+        <a href="pricing.html">Pricing</a>
+        <a href="faq.html">FAQ</a>
+      </div>
+      <a href="register.html" class="btn btn-primary nav-cta">Register</a>
+      <button class="nav-toggle" aria-expanded="false" aria-controls="nav-menu" aria-label="Toggle menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+
+  <main id="main">
+    <!-- ====== Page Header ====== -->
+    <header class="page-header">
+      <div class="container">
+        <h1>Training Schedule</h1>
+        <p>Flexible sessions that fit your family's life.</p>
+      </div>
+    </header>
+
+    <!-- ====== Session Types ====== -->
+    <section class="section" aria-labelledby="sessions-heading">
+      <div class="container">
+        <div class="schedule-intro">
+          <h2 id="sessions-heading">Session Types</h2>
+          <p>All sessions are by appointment. Choose your preferred format and add a placeholder to your calendar — then confirm the exact time with the coach.</p>
+        </div>
+
+        <div class="session-cards">
+          <!-- Private 1-on-1 -->
+          <div class="card session-card">
+            <div class="session-card-header">
+              <h3>Private 1-on-1</h3>
+              <p>Focused, individualized training</p>
+            </div>
+            <div class="session-card-body">
+              <div class="session-detail">
+                <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+                <span>60 minutes per session</span>
+              </div>
+              <div class="session-detail">
+                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/></svg>
+                <span>Just you and the coach</span>
+              </div>
+              <div class="session-detail">
+                <svg viewBox="0 0 24 24" aria-hidden="true"><line x1="12" y1="1" x2="12" y2="23"/><path d="M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"/></svg>
+                <span>$80 per session</span>
+              </div>
+              <button class="btn btn-primary" data-ics="private" aria-label="Add private session to calendar">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="3" y="4" width="18" height="18" rx="2" ry="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/></svg>
+                Add to Calendar
+              </button>
+            </div>
+          </div>
+
+          <!-- Small Group -->
+          <div class="card session-card">
+            <div class="session-card-header group">
+              <h3>Small Group</h3>
+              <p>Train with teammates, grow together</p>
+            </div>
+            <div class="session-card-body">
+              <div class="session-detail">
+                <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+                <span>90 minutes per session</span>
+              </div>
+              <div class="session-detail">
+                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87M16 3.13a4 4 0 0 1 0 7.75"/></svg>
+                <span>3–6 players per group</span>
+              </div>
+              <div class="session-detail">
+                <svg viewBox="0 0 24 24" aria-hidden="true"><line x1="12" y1="1" x2="12" y2="23"/><path d="M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"/></svg>
+                <span>$40 per player per session</span>
+              </div>
+              <button class="btn btn-secondary" data-ics="group" aria-label="Add group session to calendar">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="3" y="4" width="18" height="18" rx="2" ry="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/></svg>
+                Add to Calendar
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ====== General Availability ====== -->
+    <section class="section availability" aria-labelledby="availability-heading">
+      <div class="container">
+        <div class="section-title">
+          <h2 id="availability-heading">General Availability</h2>
+          <p>These are typical availability windows. Exact times are confirmed when you book.</p>
+        </div>
+
+        <div class="availability-grid">
+          <div class="avail-slot">
+            <span class="day">Monday</span>
+            <span class="time">3:00 PM – 7:00 PM</span>
+          </div>
+          <div class="avail-slot">
+            <span class="day">Tuesday</span>
+            <span class="time">3:00 PM – 7:00 PM</span>
+          </div>
+          <div class="avail-slot">
+            <span class="day">Wednesday</span>
+            <span class="time">3:00 PM – 7:00 PM</span>
+          </div>
+          <div class="avail-slot">
+            <span class="day">Thursday</span>
+            <span class="time">3:00 PM – 7:00 PM</span>
+          </div>
+          <div class="avail-slot">
+            <span class="day">Friday</span>
+            <span class="time">3:00 PM – 6:00 PM</span>
+          </div>
+          <div class="avail-slot">
+            <span class="day">Saturday</span>
+            <span class="time">8:00 AM – 12:00 PM</span>
+          </div>
+        </div>
+
+        <div class="schedule-note">
+          <p><strong>How Booking Works</strong>
+          Register first, then we'll work with you to find the perfect time slot. All sessions are confirmed directly with the coach.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ====== CTA ====== -->
+    <section class="section cta-banner" style="background: var(--clr-blue); color: var(--clr-white); text-align: center;">
+      <div class="container">
+        <h2 style="color: var(--clr-white);">Ready to Book Your First Session?</h2>
+        <p style="opacity: 0.9; max-width: 500px; margin: 0 auto var(--space-xl);">Register today and we'll get you scheduled.</p>
+        <a href="register.html" class="btn btn-lg" style="background: var(--clr-white); color: var(--clr-blue); font-weight: 700;">Register Now</a>
+      </div>
+    </section>
+  </main>
+
+  <!-- ====== Footer ====== -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <h3>City Ballers</h3>
+          <p>Elite youth soccer training from a pro-level player. Building the next generation of confident, skilled athletes.</p>
+          <div class="footer-socials">
+            <a href="#" aria-label="Instagram"><svg viewBox="0 0 24 24"><rect x="2" y="2" width="20" height="20" rx="5" ry="5" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="12" cy="12" r="5" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="17.5" cy="6.5" r="1.5"/></svg></a>
+            <a href="#" aria-label="Twitter / X"><svg viewBox="0 0 24 24"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg></a>
+            <a href="#" aria-label="Facebook"><svg viewBox="0 0 24 24"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z" fill="none" stroke="currentColor" stroke-width="2"/></svg></a>
+          </div>
+        </div>
+        <div class="footer-links">
+          <h4>Quick Links</h4>
+          <ul>
+            <li><a href="../index.html">Home</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="schedule.html">Schedule</a></li>
+            <li><a href="pricing.html">Pricing</a></li>
+            <li><a href="faq.html">FAQ</a></li>
+            <li><a href="register.html">Register</a></li>
+          </ul>
+        </div>
+        <div class="footer-links">
+          <h4>Contact</h4>
+          <ul class="footer-contact">
+            <li>info@cityballers.com</li>
+            <li>(555) 123-4567</li>
+            <li>New York, NY</li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>&copy; <span id="copyright-year">2026</span> City Ballers. All rights reserved.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="../js/utils.js"></script>
+  <script src="../js/nav.js"></script>
+  <script src="../js/schedule.js"></script>
+</body>
+</html>

@@ -1,0 +1,235 @@
+/* ============================================
+   CITY BALLERS — Registration Form
+   ============================================ */
+
+.register-section {
+  max-width: 720px;
+  margin: 0 auto;
+  padding: var(--space-3xl) var(--space-lg);
+}
+
+.form-section {
+  margin-bottom: var(--space-2xl);
+}
+
+.form-section-title {
+  display: flex;
+  align-items: center;
+  gap: var(--space-sm);
+  margin-bottom: var(--space-lg);
+  padding-bottom: var(--space-sm);
+  border-bottom: 2px solid var(--clr-blue-light);
+}
+
+.form-section-title .step-num {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 28px;
+  height: 28px;
+  background: var(--clr-blue);
+  color: var(--clr-white);
+  border-radius: 50%;
+  font-family: var(--ff-heading);
+  font-weight: 700;
+  font-size: var(--fs-sm);
+}
+
+.form-section-title h2 {
+  font-size: var(--fs-lg);
+}
+
+/* --- Form fields --- */
+.form-row {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: var(--space-md);
+  margin-bottom: var(--space-md);
+}
+
+@media (min-width: 600px) {
+  .form-row.two-col {
+    grid-template-columns: 1fr 1fr;
+  }
+
+  .form-row.three-col {
+    grid-template-columns: 1fr 1fr 1fr;
+  }
+}
+
+.form-group {
+  display: flex;
+  flex-direction: column;
+}
+
+.form-group label {
+  font-family: var(--ff-heading);
+  font-weight: 600;
+  font-size: var(--fs-sm);
+  margin-bottom: var(--space-xs);
+  color: var(--clr-dark);
+}
+
+.form-group label .required {
+  color: var(--clr-error);
+  margin-left: 2px;
+}
+
+.form-group input,
+.form-group select,
+.form-group textarea {
+  padding: 0.7rem 0.9rem;
+  border: 1.5px solid var(--clr-gray-200);
+  border-radius: var(--radius-sm);
+  background: var(--clr-white);
+  color: var(--clr-dark);
+  transition: border-color var(--transition), box-shadow var(--transition);
+  outline: none;
+}
+
+.form-group input:focus,
+.form-group select:focus,
+.form-group textarea:focus {
+  border-color: var(--clr-blue);
+  box-shadow: 0 0 0 3px rgba(21, 101, 192, 0.12);
+}
+
+.form-group input.error,
+.form-group select.error,
+.form-group textarea.error {
+  border-color: var(--clr-error);
+  box-shadow: 0 0 0 3px rgba(211, 47, 47, 0.1);
+}
+
+.form-group textarea {
+  resize: vertical;
+  min-height: 80px;
+}
+
+.form-group .error-msg {
+  font-size: var(--fs-xs);
+  color: var(--clr-error);
+  margin-top: var(--space-xs);
+  display: none;
+}
+
+.form-group .error-msg.visible {
+  display: block;
+}
+
+.form-group .hint {
+  font-size: var(--fs-xs);
+  color: var(--clr-gray-400);
+  margin-top: var(--space-xs);
+}
+
+/* --- Radio groups --- */
+.radio-group,
+.checkbox-group {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-md);
+  margin-top: var(--space-xs);
+}
+
+.radio-option,
+.checkbox-option {
+  display: flex;
+  align-items: flex-start;
+  gap: var(--space-sm);
+  cursor: pointer;
+}
+
+.radio-option input,
+.checkbox-option input {
+  margin-top: 3px;
+  accent-color: var(--clr-blue);
+}
+
+.radio-option span {
+  font-size: var(--fs-sm);
+}
+
+/* --- Waiver --- */
+.waiver-box {
+  background: var(--clr-off-white);
+  border: 1px solid var(--clr-gray-100);
+  border-radius: var(--radius-md);
+  padding: var(--space-lg);
+  margin-bottom: var(--space-md);
+}
+
+.waiver-box p {
+  font-size: var(--fs-sm);
+  color: var(--clr-gray-600);
+  line-height: 1.7;
+}
+
+.waiver-checkbox {
+  display: flex;
+  align-items: flex-start;
+  gap: var(--space-sm);
+  cursor: pointer;
+}
+
+.waiver-checkbox input {
+  margin-top: 4px;
+  accent-color: var(--clr-blue);
+}
+
+.waiver-checkbox span {
+  font-size: var(--fs-sm);
+  font-weight: 500;
+}
+
+/* --- Submit --- */
+.form-submit {
+  text-align: center;
+  margin-top: var(--space-2xl);
+}
+
+.form-submit .btn {
+  min-width: 240px;
+}
+
+/* --- Success message --- */
+.success-message {
+  display: none;
+  text-align: center;
+  padding: var(--space-3xl) var(--space-lg);
+  max-width: 520px;
+  margin: 0 auto;
+}
+
+.success-message.visible {
+  display: block;
+}
+
+.success-icon {
+  width: 72px;
+  height: 72px;
+  margin: 0 auto var(--space-lg);
+  background: var(--clr-success-light);
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.success-icon svg {
+  width: 36px;
+  height: 36px;
+  stroke: var(--clr-success);
+  fill: none;
+  stroke-width: 2.5;
+}
+
+.success-message h2 {
+  margin-bottom: var(--space-md);
+  color: var(--clr-success);
+}
+
+.success-message p {
+  color: var(--clr-gray-600);
+  margin-bottom: var(--space-lg);
+}

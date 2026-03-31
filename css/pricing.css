@@ -1,0 +1,171 @@
+/* ============================================
+   CITY BALLERS — Pricing Page
+   ============================================ */
+
+.pricing-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: var(--space-xl);
+  max-width: 900px;
+  margin: 0 auto;
+}
+
+@media (min-width: 768px) {
+  .pricing-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+.pricing-card {
+  padding: 0;
+  overflow: hidden;
+  position: relative;
+}
+
+.pricing-card.featured {
+  border: 2px solid var(--clr-blue);
+}
+
+.pricing-card.featured::before {
+  content: 'Most Popular';
+  position: absolute;
+  top: 16px;
+  right: -28px;
+  background: var(--clr-blue);
+  color: var(--clr-white);
+  font-family: var(--ff-heading);
+  font-size: var(--fs-xs);
+  font-weight: 700;
+  padding: 4px 36px;
+  transform: rotate(45deg);
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+}
+
+.pricing-header {
+  padding: var(--space-xl);
+  text-align: center;
+  border-bottom: 1px solid var(--clr-gray-100);
+}
+
+.pricing-header h3 {
+  margin-bottom: var(--space-xs);
+}
+
+.pricing-header .subtitle {
+  font-size: var(--fs-sm);
+  color: var(--clr-gray-400);
+}
+
+.pricing-amount {
+  padding: var(--space-xl);
+  text-align: center;
+}
+
+.pricing-amount .price {
+  font-family: var(--ff-heading);
+  font-weight: 800;
+  font-size: var(--fs-3xl);
+  color: var(--clr-blue);
+}
+
+.pricing-amount .per {
+  font-size: var(--fs-sm);
+  color: var(--clr-gray-400);
+}
+
+.pricing-features {
+  padding: 0 var(--space-xl) var(--space-xl);
+}
+
+.pricing-features ul {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-sm);
+}
+
+.pricing-features li {
+  display: flex;
+  align-items: center;
+  gap: var(--space-sm);
+  font-size: var(--fs-sm);
+  color: var(--clr-gray-600);
+}
+
+.pricing-features li svg {
+  width: 18px;
+  height: 18px;
+  stroke: var(--clr-blue);
+  fill: none;
+  stroke-width: 2.5;
+  flex-shrink: 0;
+}
+
+.pricing-footer {
+  padding: 0 var(--space-xl) var(--space-xl);
+}
+
+.pricing-footer .btn {
+  width: 100%;
+}
+
+/* --- Package deals --- */
+.packages {
+  background: var(--clr-off-white);
+}
+
+.packages-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: var(--space-lg);
+  max-width: 900px;
+  margin: 0 auto;
+}
+
+@media (min-width: 768px) {
+  .packages-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+.package-card {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+.package-card .save-badge {
+  display: inline-block;
+  background: var(--clr-blue-light);
+  color: var(--clr-blue-dark);
+  padding: var(--space-xs) var(--space-sm);
+  border-radius: 50px;
+  font-size: var(--fs-xs);
+  font-weight: 700;
+  margin-bottom: var(--space-md);
+}
+
+.package-card h3 {
+  margin-bottom: var(--space-sm);
+}
+
+.package-card .package-price {
+  font-family: var(--ff-heading);
+  font-size: var(--fs-2xl);
+  font-weight: 800;
+  color: var(--clr-blue);
+  margin-bottom: var(--space-sm);
+}
+
+.package-card .package-details {
+  font-size: var(--fs-sm);
+  color: var(--clr-gray-600);
+  margin-bottom: var(--space-lg);
+}
+
+.pricing-note {
+  text-align: center;
+  margin-top: var(--space-2xl);
+  color: var(--clr-gray-600);
+  font-size: var(--fs-sm);
+}

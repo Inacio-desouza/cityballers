@@ -8,9 +8,7 @@
   left: 0;
   right: 0;
   height: var(--nav-height);
-  background: rgba(255, 255, 255, 0.95);
-  backdrop-filter: blur(10px);
-  -webkit-backdrop-filter: blur(10px);
+  background: var(--clr-white);
   border-bottom: 1px solid var(--clr-gray-100);
   z-index: 1000;
   transition: box-shadow var(--transition);
@@ -64,31 +62,42 @@
 
 /* --- Nav links --- */
 .nav-links {
-  display: none;
+  display: flex;
   flex-direction: column;
   align-items: center;
-  gap: var(--space-lg);
+  justify-content: center;
+  gap: var(--space-xl);
   position: fixed;
   inset: 0;
   background: var(--clr-white);
-  padding-top: calc(var(--nav-height) + var(--space-3xl));
+  padding-top: var(--nav-height);
   z-index: 999;
+  opacity: 0;
+  visibility: hidden;
+  pointer-events: none;
+  transition: opacity 0.25s ease, visibility 0.25s ease;
 }
 
 .nav-links.open {
-  display: flex;
+  opacity: 1;
+  visibility: visible;
+  pointer-events: auto;
 }
 
-.nav-links a {
+.mobile-nav-cta {
+  margin-top: var(--space-md);
+}
+
+.nav-links a:not(.btn) {
   font-family: var(--ff-heading);
-  font-weight: 500;
-  font-size: var(--fs-lg);
-  color: var(--clr-gray-600);
+  font-weight: 600;
+  font-size: var(--fs-xl);
+  color: var(--clr-dark);
   transition: color var(--transition);
   position: relative;
 }
 
-.nav-links a::after {
+.nav-links a:not(.btn)::after {
   content: '';
   position: absolute;
   bottom: -4px;
@@ -99,13 +108,13 @@
   transition: width var(--transition);
 }
 
-.nav-links a:hover,
-.nav-links a[aria-current="page"] {
+.nav-links a:not(.btn):hover,
+.nav-links a:not(.btn)[aria-current="page"] {
   color: var(--clr-blue);
 }
 
-.nav-links a:hover::after,
-.nav-links a[aria-current="page"]::after {
+.nav-links a:not(.btn):hover::after,
+.nav-links a:not(.btn)[aria-current="page"]::after {
   width: 100%;
 }
 
@@ -154,10 +163,17 @@
     background: none;
     padding-top: 0;
     gap: var(--space-xl);
+    opacity: 1;
+    visibility: visible;
+    pointer-events: auto;
   }
 
-  .nav-links a {
+  .nav-links a:not(.btn) {
     font-size: var(--fs-sm);
+  }
+
+  .mobile-nav-cta {
+    display: none;
   }
 
   .nav-toggle {
